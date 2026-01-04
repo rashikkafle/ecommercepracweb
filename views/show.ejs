@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+</head>
+<body>
+   <div class="  flex gap-3 flex-row flex-wrap bg-zinc-200 w-screen h-screen">
+                  <% username.forEach((val)=>{ %>
+
+       <div class="border-1 w-50 h-70 m-3 p-1 rounded-lg bg-zinc-300  ">
+              <p class="text-2xl m-1"> <%=val.name %></p>
+               <img  class=" w-48 h-45 rounded-lg  border-2 border-zinc-500"src=" <%=val.imageurl %>">
+               <p class="text-xs text-zinc-600 m-1 flex-wrap"><%=val.email %></p>
+               <a href="./delete/<%=val._id %>" class="text-sm mx-4 text-red-500">Delete</a>
+               <a href="./edit/<%=val._id %>" class="text-xs mx-10 text-zinc-500">Edit</a>
+               
+
+       </div>
+
+
+<%})%>
+   </div>
+
+</body>
+</html>

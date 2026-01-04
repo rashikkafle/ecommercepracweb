@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <p> hello</p>
+    <div>
+        <div>
+            <form action="/create" method="post">
+                <input
+                name="name"
+                class="border-1 border-black-100 rounded-lg mx-2 my-3 p-2"
+                type="text"
+                placeholder="enter the name"
+                />
+                <input
+                name="email"
+                 class="border-1 border-black-100 rounded-lg mx-2 my-3 p-2"
+                type="text"
+                placeholder="enter the emails"
+                />
+                <input
+                name="imageurl"
+                class="border-1 border-black-100 rounded-lg mx-2 my-3 p-2"
+                    type="text" placeholder="Enetr the image urls">
+                <input class="bg-blue-300 p-1 m-3 rounded-lg" type="submit" value="create">
+            </form>
+            <a href="./show"> Read collection</a>
+
+        </div>
+    </div>
+</body>
+</html>
